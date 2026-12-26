@@ -1,0 +1,1 @@
+Python makes it possible to build useful programs.\nThis sample file is used to demonstrate the word counter.\n
